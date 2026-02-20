@@ -1,0 +1,15 @@
+html{
+  background-color: skyblue;
+}
+ul{
+  margin-left: 30px 40px;
+  row-gap: 10px;
+  background-color: yellow;
+}
+section{
+  margin: 30px 40px;
+  background-color: red;
+}
+h3{
+  display: flex;
+}
